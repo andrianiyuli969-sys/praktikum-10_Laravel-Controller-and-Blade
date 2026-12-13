@@ -1,47 +1,22 @@
-# Praktikum 8 - Laravel (E-Commerce)
-
-Project ini dibuat untuk memenuhi tugas **Praktikum 8** menggunakan framework **Laravel**. Project ini merupakan dasar (fondasi) aplikasi e-commerce. 
+# Praktikum 10 - Laravel Controller & Blade Template (E-Commerce)
 
 ## Identitas
+- Nama: Yuli Andriani
+- NIM: 2511501042
+- Mata Kuliah: Pemrograman Fullstack
 
-- **Nama** :  Yuli Andriani
-- **NIM** : 2511501042
-- **Mata Kuliah** : pemrogramman Fullstack
-
-## Teknologi yang Digunakan
-
-- PHP
-- Laravel
-- Composer
-- Node.js & NPM (Vite)
-- MySQL (via Laragon)
-- Git & GitHub
+## Fitur
+- Layout utama dengan Blade template inheritance
+- Tambah dan edit kategori serta produk
+- Validasi form dan perlindungan CSRF
+- Dropdown kategori dari database
 
 ## Kebutuhan Sistem
+PHP 8.4.1+, Laravel 13, Composer, Node.js, dan MySQL (Laragon)
 
-Pastikan sudah terpasang:
-
-- PHP 8.2 atau lebih baru
-- Composer
-- Node.js & NPM
-- MySQL
-- Laragon 
-
-## Struktur Folder Utama
-
-| Folder | Keterangan |
-|---|---|
-| `app/` | Berisi Model, Controller, dan Provider |
-| `bootstrap/` | File untuk inisialisasi framework |
-| `config/` | File konfigurasi aplikasi |
-| `database/` | Migration, factory, dan seeder |
-| `public/` | Entry point aplikasi dan aset publik |
-| `resources/` | View (Blade), CSS, dan JavaScript |
-| `routes/` | Definisi route aplikasi |
-| `storage/` | File log, cache, dan upload |
-| `tests/` | Pengujian aplikasi |
-
-## Catatan
-
-- File `.env`, folder `vendor/`, dan `node_modules/` tidak disertakan di repository ini (sengaja di-ignore oleh Git). Gunakan langkah instalasi di atas untuk menyiapkannya.
-
+## Cara Menjalankan
+1. `composer install`
+2. Salin `.env.example` menjadi `.env`, lalu atur database
+3. `php artisan key:generate`
+4. `php artisan migrate`
+5. `php artisan serve`
